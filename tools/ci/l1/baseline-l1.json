@@ -1,0 +1,2205 @@
+{
+  "versi": 1,
+  "entri": [
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/anjungan/Site.php",
+      "fingerprint": "61c7b6e32d3e3d0edf9299919b657ea18eb5dffb489dd8bd596d64182139dc21",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 3661
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/anjungan/Site.php",
+      "fingerprint": "76430999d15d25fd3833cfbc100e0fa5b3a6a65737e99328212c5871c76b2203",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 2858
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/anjungan/Site.php",
+      "fingerprint": "78e868eb6a756138f00e176215430c3d22f30e506bf35ef5c81b541788a7b422",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 3475
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/anjungan/Site.php",
+      "fingerprint": "bf22bfb68544c611c0b975c5af0e077b1ebb73f3ccf41381032366949fb0a124",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 3255
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/anjungan/Site.php",
+      "fingerprint": "d4bd2bf3d52d3401dfa595f1686cf032a241bdc4e1db4e4b9ee037786c56cbba",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 2846
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/anjungan/Site.php",
+      "fingerprint": "dd96fe88060ed482b81fb633f32b31f8d9ed25a283b356dd09af84fac067311b",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 2954
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/api/Site.php",
+      "fingerprint": "182e7f039fdad5cf395e15a85e401c0efa77a963aaaf514f78a0b0a89b22e58f",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 864
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/api/Site.php",
+      "fingerprint": "a6f5900f19828fc4257a082d5e6ce58a4b99978c35f5adb496c9a8468e00d2e9",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1115
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/api/Site.php",
+      "fingerprint": "bb38ed9af8a9fe3e8eff36f61e853173d00332bfb451aec024eb5797c6cd088e",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1103
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/api/Site.php",
+      "fingerprint": "cc51adfbac0f5291e39018bac39766b203fbeb50d4150322e5bb01aa96fccdeb",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 869
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/apotek_ralan/Admin.php",
+      "fingerprint": "095014a8fed412796e5491043618f2836fe54ca6c0a321cd4e7a3eaa7464c6ce",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1648
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/apotek_ralan/Admin.php",
+      "fingerprint": "13d2de0c44bed56197864942e1a947694864cb8ddc95c29e9ecd32da62d46cfa",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1498
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/apotek_ralan/Admin.php",
+      "fingerprint": "183293c8a33ea9c7b7d4252df1623c594b188d86172bcb54ba0911a018e37e38",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1383
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/apotek_ralan/Admin.php",
+      "fingerprint": "35cd18b3047b502a217057ff84c8cb18f4714faf9954235047fe8acaa6c2380a",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1372
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/apotek_ralan/Admin.php",
+      "fingerprint": "4eeaebf8812c5c8c62a9a05d26f22abbbbb52dd8042332be682727d9899d6d6a",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1638
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/apotek_ralan/Admin.php",
+      "fingerprint": "6c726b31b68af734ae3473edfa9dadad10b11faa66d7f85b3989da7c9e1d24f9",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1387
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/apotek_ralan/Admin.php",
+      "fingerprint": "817f71c9fb33cf92b25cac5f3ce580119817e3936608096563b0f6af17eed897",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1647
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/apotek_ralan/Admin.php",
+      "fingerprint": "a3e68e2c0a22b8eb9172188e81c3a2273097dcfdf01374a6f9fcd6837a17b50c",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1494
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/apotek_ralan/Admin.php",
+      "fingerprint": "e6a8f504e04ce75f7b604d24f0e05d9732da2f9109fd1f0aea9f83a884bab270",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1483
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "variable.undefined",
+      "path": "plugins/apotek_ralan/Admin.php",
+      "fingerprint": "b56f49bf37cf19f3542f697f1418b62566d3c834ee381027bdf7ef44152cd216",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1921
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "variable.undefined",
+      "path": "plugins/apotek_ralan/Admin.php",
+      "fingerprint": "d9fe0d5b495df573969e22799c8a0391ca8d9baae93b81a6e0cdffbdfe5c73fe",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1921
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "variable.undefined",
+      "path": "plugins/apotek_ralan/Admin.php",
+      "fingerprint": "f9065c58260d7c2b67db0bbd3b137ff31331e23112fba6f741e45b96dcf64dc2",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1921
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/apotek_ranap/Admin.php",
+      "fingerprint": "0be7f7f7308f672064f7d631ba1ee8254ea23c1a862a732b2db7240bf3b3562e",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1722
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/apotek_ranap/Admin.php",
+      "fingerprint": "0df5eb813d35929ebdc5a3d4b78e338bc9e6c263ce9f776a271f58bf57954047",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1496
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/apotek_ranap/Admin.php",
+      "fingerprint": "17bf439ba81e04a83ea5e04e80318f7df0023e73dd7bf1cbe863763af8742769",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1731
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/apotek_ranap/Admin.php",
+      "fingerprint": "19ce06d36f6a7c74c0303244930e251d855ecc255882a92b2895daf28b9bdc47",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1579
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/apotek_ranap/Admin.php",
+      "fingerprint": "3c360c00ea7145332517a11f616ba82d43f11236d10aad7f5ee92421f6838113",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1481
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/apotek_ranap/Admin.php",
+      "fingerprint": "94e8841efafd31f72e2eb9288afab3ab7d09d3000198fe31d7bd3f254838a6dd",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1732
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/apotek_ranap/Admin.php",
+      "fingerprint": "bbabb6cc63c0030d9e77f1c33856a96b56c83609dc96abf059b10b6e29a2d685",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1569
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/apotek_ranap/Admin.php",
+      "fingerprint": "d9d0235326573e8393fea088495e8e5b45cd260230f750e728b2898ab14b6701",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1492
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/apotek_ranap/Admin.php",
+      "fingerprint": "dbfbf83a52fc4130e593924bed0e1a5e511589041cbf06f795bc7958a75cc937",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1578
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/bpjs_emr/Admin.php",
+      "fingerprint": "5dc0687dfd20f7327604f8d362f3a6b9e556e8ea46ee9733a668176a66356f5d",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1684
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/bpjs_emr/Admin.php",
+      "fingerprint": "f4db07c4c9de16a1211811317e5707ec83fd03b2f72d02c1d9d8069d3678129c",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1703
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "variable.undefined",
+      "path": "plugins/bpjs_emr/Admin.php",
+      "fingerprint": "1516baa1edfb895eb2f704e15064748057acc32b35759d3e7e6d9462f897dadf",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 924
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "variable.undefined",
+      "path": "plugins/bpjs_emr/Admin.php",
+      "fingerprint": "c25e12f6a867cbd9edc4131c3cd3b309269d38381dacea9c2aa4591cf2c53b70",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 921
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/bridging_hfis/Admin.php",
+      "fingerprint": "971e6bd13f8d0caeaca7f5b33dd4824447bc4dc396a587615dc07c1b93b1a961",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 163
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/clinical_pathway/Admin.php",
+      "fingerprint": "6864f231e517174c22afc60af31a480968c0efdda99b2f78f215110e6aba94f2",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 385
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "unset.offset",
+      "path": "plugins/dokter_igd/Admin.php",
+      "fingerprint": "ab0b503fd540098414fa9a6398793cba81a7a206ee2048e2e704fa65ae77701f",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 2323
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/dokter_ralan/Admin.php",
+      "fingerprint": "98398111b9c94ae9b26c26ac3e2ab5e08636c57ba929d5295e94f1cbe827203b",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1291
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/esignature/Admin.php",
+      "fingerprint": "bd42bd2fdfc73687ed33e5ef695b9966ef4e668390847a31fe8f612ea21de622",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 186
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/icare/Admin.php",
+      "fingerprint": "e55fd5091e56089cea99d656edbcc62a7d6277154867a80ae07eda86aaddc77a",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 117
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/igd/Admin.php",
+      "fingerprint": "28e2637a778f6cad7da649280ec97c46bcc2ce54cfbefaa230f0817dba416c44",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1422
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/igd/Admin.php",
+      "fingerprint": "97ca1f9acae38361d45d5a709e97e5834164bb8c33e1314d0938e47e3d710ecd",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1408
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/igd/Admin.php",
+      "fingerprint": "cc34f4bb06c36a95e8817202fb549652f1a5640dd442012b3d7fd5b801eca9a8",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1418
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "unset.offset",
+      "path": "plugins/igd/Admin.php",
+      "fingerprint": "a23f4f4c97664af680aa269fa664c86c9a1775b932b5b1114ea8ebe1e6621a86",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1738
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "variable.undefined",
+      "path": "plugins/inventaris/Admin.php",
+      "fingerprint": "e74abae3a29d8fc0029ba370ffe1e035a63c6c3824f04b570812c758bcd4925f",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 635
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "variable.undefined",
+      "path": "plugins/inventaris/Admin.php",
+      "fingerprint": "f19a468484e15378caabf22459c4a8ef8f5254f112761853918592f6f82b413f",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 634
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/jkn_mobile/Admin.php",
+      "fingerprint": "21c3b7ac4a3fbeca5f85875978feacc85fdb87c76cf96a894860d234b5107ca9",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 131
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/jkn_mobile/Admin.php",
+      "fingerprint": "72fd946ec82102727f6cbd29b6374828736e6ea8aedc0bc09ceeb87cdc43e45a",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 360
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/jkn_mobile/Admin.php",
+      "fingerprint": "86e622e8038abdd8c9aaa82a9e9242a9a086343ea9ec3ab5b522502c74afed70",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 266
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/jkn_mobile/Admin.php",
+      "fingerprint": "d0339ffe486478d05ae417d17fc2af6b0ece1c672768a59100b15be69d158791",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 186
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/jkn_mobile/Admin.php",
+      "fingerprint": "ed00d1c5efdf360a4c69aa92c5304bb97fb7af06c391a550709c8cb9c53e410e",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 152
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/jkn_mobile/Site.php",
+      "fingerprint": "bb424126c50b512d83a9d393c56d62f3364ed9f9bacd15133ac3b61461bee9de",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 3784
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/jkn_mobile/Site.php",
+      "fingerprint": "fa0e0dcd4fe74cc66ef7ad07a387e5de96b3520e0693c6bf485fd68f8661ca1e",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 2203
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "variable.undefined",
+      "path": "plugins/jkn_mobile/Site.php",
+      "fingerprint": "0c892409796f71b9050cd2c7de2a6fb8562b1f283d244b992faa1395265cbd04",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 2488
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "variable.undefined",
+      "path": "plugins/jkn_mobile/Site.php",
+      "fingerprint": "135460adbb63a59f1f8f65e457f187db6cff11692e2a90c5c7199344cc49e3dc",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 2544
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "variable.undefined",
+      "path": "plugins/jkn_mobile/Site.php",
+      "fingerprint": "c3b4d74e1afb2303ab24a17d3706a4033e95bece5974f98b4fcc6ff0d1cd7ca4",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 2506
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "variable.undefined",
+      "path": "plugins/jkn_mobile/Site.php",
+      "fingerprint": "fd1efc0b084c84466e633cec9f0dd1bc59beafc777d9592c62adda577995574a",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 2526
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/kasir_rawat_inap/Admin.php",
+      "fingerprint": "35657f9ab102d4b6198bae97bd39bcca584b0f34450229c1d1328ccbc12516ee",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 2130
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/kasir_rawat_inap/Admin.php",
+      "fingerprint": "3ea4f15f7139a4307636df5e9c6fdb3d0088c0040e42ecbdaecdc7b22f9d04c8",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1981
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/kasir_rawat_inap/Admin.php",
+      "fingerprint": "c8c7411cd847366d88f271566e022a467ec2a421d47f6858ac5637f0f49fa004",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1973
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/kasir_rawat_inap/Admin.php",
+      "fingerprint": "d20637684f9abe21338a628fdb6e6ffe18a2ed5a86a16d01de6d0ea764718930",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 2142
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/kasir_rawat_jalan/Admin.php",
+      "fingerprint": "1677d663c68e3bf018ebc76b658dc7829c678035b23cb160b6c04fa9ced51cd2",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 2684
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/kasir_rawat_jalan/Admin.php",
+      "fingerprint": "3ce5d84c20acdd94d519bf7564f45c1587797773d96172f17dc2c405291cd93f",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 2845
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/kasir_rawat_jalan/Admin.php",
+      "fingerprint": "b7483108e102d6ee19bd1f447414f1a3e2d84526387aa7d64b923eee8a167f7f",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 2833
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/kasir_rawat_jalan/Admin.php",
+      "fingerprint": "ed2f87d54ca44996791f7a9550cf2bda690924c33aa766d3296f73a8765a35ea",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 2676
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/kepegawaian/Admin.php",
+      "fingerprint": "3a7cea1ec2d0a0912075741d69d92ede1629e3e72acfe8ad2a36241518932865",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 267
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/kepegawaian/Admin.php",
+      "fingerprint": "9ef0cc2183aebe92c7d9691eab340fb60dbbb0c9276cbcd201f50b079005c1dd",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 277
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/kepegawaian/Admin.php",
+      "fingerprint": "e536179c2630fabd876a8b48495e5a9f6268f610a3b02c96ed89f400f2fa31a3",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 282
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "array.duplicateKey",
+      "path": "plugins/laboratorium/Admin.php",
+      "fingerprint": "905dd40411a2172627b15c2846ab7de1fc4ae9812e2c09bbec4a8c8b8f6001d7",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 996
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "array.duplicateKey",
+      "path": "plugins/laboratorium/Admin.php",
+      "fingerprint": "d6c3ce9bc038946ecfceb43817b3d378d259668c4b993a1e0a36dac59e1f2737",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 900
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/laboratorium/Admin.php",
+      "fingerprint": "0912bb619e788c34105503ae3dc24563a7b39b6ac0ed8a7eb241bc340c907f6a",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1315
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/laboratorium/Admin.php",
+      "fingerprint": "266c2fb0808737495443c8b99e42fbac7d5cd8322186fce84afc36a059222645",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 2011
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/laboratorium/Admin.php",
+      "fingerprint": "5267c43c98aa7b8bd88ad0c9afa41aa1811c8de391eb7d436bad0c8a47b55ebe",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1326
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/laboratorium/Admin.php",
+      "fingerprint": "decf58655c94dd35c6b21e8ef688a2a8e8806b141dbb4a545cfb23818b77fd73",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1999
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/laboratorium/Admin.php",
+      "fingerprint": "eefb2815a21d9e5c35c9cb6a2cf59f7d1f899fbaf3c5e8ce530a07ddcfa74b5a",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1323
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/master/Admin.php",
+      "fingerprint": "1849aab6dc30ed3e23cb5533898531a69c7f4feec4adc596b4f6d5f2614ab263",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 3309
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/master/Admin.php",
+      "fingerprint": "349fb38634aff8f24a5efe6515dc581d1cbfe8d92102f61f45799fed2ce47229",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 3454
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/master/Admin.php",
+      "fingerprint": "4546f58b0342c6e2645c2de3afac5d40a5bb1942328b1b32b340967a87ad25ac",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 3032
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/master/Admin.php",
+      "fingerprint": "817760f65eef3e4dd1faedfefd58c6e62af15231c16825ac12c48f6ba55704a8",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 3160
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/master/Admin.php",
+      "fingerprint": "960d46ada71e522cd7cefa98f5975402086378a4b6096c7d6b7973b902486cb5",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 3032
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/master/Admin.php",
+      "fingerprint": "f1d935e8c837b101d546c64a188f8feeff8a5056d3cc1425432381b0dd3a6c13",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 3309
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/master/Admin.php",
+      "fingerprint": "f5ce08103a314274e72aea2f936e67d7a01c75b225992d54dce630aa3a890157",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 3454
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/master/Admin.php",
+      "fingerprint": "fee06886c8fb2f5ee5b21754459413c0b5f766ec126b076b1e28af3856980cf3",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 3160
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "arguments.count",
+      "path": "plugins/master/src/JnsPerawatanLab.php",
+      "fingerprint": "287d695a7cbd927605b271805b1c7b321548fe76578b5eeefb3c56a9c44115a7",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 195
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "arguments.count",
+      "path": "plugins/master/src/JnsPerawatanLab.php",
+      "fingerprint": "9bb9c7110456cfe0c896373ce4e2bb31762d9d13134ee44f3ea9f0c4f92c9191",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 181
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "arguments.count",
+      "path": "plugins/master/src/JnsPerawatanLab.php",
+      "fingerprint": "f8490f1b92289a8771b963cc6750ae139519436578d2644dc4dbb07707a73fe1",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 186
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/oral_diagnostic/Admin.php",
+      "fingerprint": "61e2e4b4df332110d68e09e70a410148a0d24be1f99a16b47118539d50d34e43",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1250
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/oral_diagnostic/Admin.php",
+      "fingerprint": "98c2daed076d99d4cd2af7d818707dc1766e1640bb46af3b14d3f9e7b97fcf53",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1246
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/oral_diagnostic/Admin.php",
+      "fingerprint": "f524ebd51f20c64b6321e99be26e78fcfc31e3b2f0b1f92255ef014870249216",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1236
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/pasien/Admin.php",
+      "fingerprint": "03c5e9131312f0a5b1c7df94e951a0bc5274ec9f281d432faf22037c80aeefb9",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1433
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/pasien/Admin.php",
+      "fingerprint": "06f942100cc3f024c7ee264b9e7c2ba9c2fd5ca22f8f03dba939ddd2f3982be0",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1408
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/pasien/Admin.php",
+      "fingerprint": "4d4a79fb7ef041115f98fb9b685309cb7324f6a9096fd057242e1738cd8378f0",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 627
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/pasien/Admin.php",
+      "fingerprint": "5a76d8a5a84af56bc7d76adcea8657c22f8675d040f95c5ac7834dab0321c4b1",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1448
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/pasien/Admin.php",
+      "fingerprint": "5ef8a0de9783ed65443fe5cda1bfa6342b126ec9d07224c2c44a75f009d4dd24",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 414
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/pasien/Admin.php",
+      "fingerprint": "9844dbf2ad37059fc172c81da0c4f688abed7ae3a5afda9691ffb31bdf2218a5",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1344
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/pasien/Admin.php",
+      "fingerprint": "a5f208d92dc45c3d5c1225ff2934e7773183ac5a71295f98229878c4ed910999",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1334
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/pasien/Admin.php",
+      "fingerprint": "c12818df25a4597ee566e8e38ea725b4a02d7305b5b15ea8a299447c1308b7a4",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1439
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/pasien/Admin.php",
+      "fingerprint": "fc07e515281c57867a582f01526a71f0ca9382e07d2d72461be8f12811cc704b",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1348
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/pasien/Admin.php",
+      "fingerprint": "fe25058792c664c18a18d04dc923862d2bdcecfb6c04fd97bf912d606640a599",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1478
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/pcare/Admin.php",
+      "fingerprint": "09c8d674c8ca2981ee5a3ca85a4a78e2ef7b0aeb852ef8da78c739dd94007790",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 430
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/pcare/Admin.php",
+      "fingerprint": "0b0c3f007d19ced59767572df390e2ac8127ed4516b586762e3e48b869d0e24a",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 855
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/pcare/Admin.php",
+      "fingerprint": "0e9d1d19f5af227348dd9cabe6058f0e8d070a66cd9556e2c32c8a0555e844e6",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1126
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/pcare/Admin.php",
+      "fingerprint": "17ac84695a2892633aa129fbf6660868b503f1ab8e8d6cd79db36603053bc010",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1481
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/pcare/Admin.php",
+      "fingerprint": "1f39943e89382aec53699667c830e67acba765b1b605e76c32d776c48bc54376",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1052
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/pcare/Admin.php",
+      "fingerprint": "2321204ce42f2b3ce6d452722d4d3ea9fa5a7e0d41462bf7a08808cff309c688",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1298
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/pcare/Admin.php",
+      "fingerprint": "281c3c4e0e591f9cbf1067e80ea99c9723ae48000fffa1149c03f1c361e889b9",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1984
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/pcare/Admin.php",
+      "fingerprint": "2949834313fff6537ce833da1d41ef4d856c1eaf6c12c8ff0382b2995dd9eb1d",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 2341
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/pcare/Admin.php",
+      "fingerprint": "31da44c43b9ea0c1ef985fb5a35573ae7da3e08695475d4dc2f7827e2285e728",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 143
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/pcare/Admin.php",
+      "fingerprint": "395fdabc2e30de0b305f9c202026ef0b6bd2923158af760c5535d82ef5b3d0e9",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 589
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/pcare/Admin.php",
+      "fingerprint": "3a66e54ead178f26fcc88fd792c035b8d78149e50888bcc0fe23ad45f5c63f6a",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1347
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/pcare/Admin.php",
+      "fingerprint": "44efa40d19da92d9772a16a4f75aa935dc4a1157f98a7d10f2efc5b617b489e7",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1427
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/pcare/Admin.php",
+      "fingerprint": "4c5e6d6279d54854a24577d6d92f6ff366c8db0d2dc379d496b034c4d2019e5f",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 752
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/pcare/Admin.php",
+      "fingerprint": "4d1e0c78c4f85434c54f949d2369a857405f25225b722a5de2d2e3f59d0dfd1d",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 311
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/pcare/Admin.php",
+      "fingerprint": "51d069c9e51930146289b3273545b06164a83b8c98e10afc520c59e49c97f8cc",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 227
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/pcare/Admin.php",
+      "fingerprint": "57505f5c6d22f00948e3e55666f29377cc92a2d6f6ac0afeb0453656b74ab820",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1212
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/pcare/Admin.php",
+      "fingerprint": "62e667481314d9fbd8919a93c7ccd4fec2252682851f1445980de0f6e2b049a8",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1636
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/pcare/Admin.php",
+      "fingerprint": "66383be6cbb691deaa227ebece97aeae5f8a39fa124f46834ccfb61b437cce1b",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 933
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/pcare/Admin.php",
+      "fingerprint": "667d0d3a6dadf9e8abfeb8c450476e8f8d1341a98863aace5670fd741d368f62",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 2157
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/pcare/Admin.php",
+      "fingerprint": "7600b0be48e00f3fa3da902fd61aee63dcc72d0372783a36d31f4535f21318c8",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1518
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/pcare/Admin.php",
+      "fingerprint": "772e9d8f0f378296cd5a666b6173bbc1b4ca6654907c2df86413ce90439ee026",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 269
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/pcare/Admin.php",
+      "fingerprint": "788329e0600f9af0a564cf7e67a8017d3b887f8c5f43d422bcd8d7226711a775",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1015
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/pcare/Admin.php",
+      "fingerprint": "7b7aa661ec1e17feb04bd9e9d1face3b5cc84b988547108b69ed956ab2909515",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 354
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/pcare/Admin.php",
+      "fingerprint": "7eec3adedf05cda2b94b0f4a28f237e8f1ef94806eb44acecc9055a708a5401d",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 626
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/pcare/Admin.php",
+      "fingerprint": "8c7a2c016506f9b6a7a83b1c996a97be8c82d2428b2b5efdd2ccd3774b9bccb9",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 668
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/pcare/Admin.php",
+      "fingerprint": "8f13dfea08e7c22a8fdab5db21373a1b09aa6135605895a483daa72342b73434",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 2250
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/pcare/Admin.php",
+      "fingerprint": "9ddbdc7387abe9eedf90a54d1fcc8a4eef8027f0a3166c27e4f17e9f0edd5866",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 978
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/pcare/Admin.php",
+      "fingerprint": "a914b3fb34161e248ea20f0adc6952af604cfc9d3069683d0ed01ac46541da19",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 2783
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/pcare/Admin.php",
+      "fingerprint": "a9c2ccfa343d28add9dc03decd163c5110eafa663fcf2ff084b523ff17464bdb",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 506
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/pcare/Admin.php",
+      "fingerprint": "af0275884c17e2359fe7aa6df1a88aeb3425a772ca7502979c43d952a6b3e0f7",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 2071
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/pcare/Admin.php",
+      "fingerprint": "b4ec4844099a0152ba98f19a2bc8f1037874834c80541dd1320b1962cd50c52b",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1089
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/pcare/Admin.php",
+      "fingerprint": "b90eacf6794d73a5cd9a6f162626bf183b420f57f58264aa67effeed4877b8e6",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1384
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/pcare/Admin.php",
+      "fingerprint": "ccd42c98ee101db70fe9839ac11a296a15f9dfab22739f0943c23c303fef1cc3",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 710
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/pcare/Admin.php",
+      "fingerprint": "d5a90a6189f3ca06a2b2509a5a6546c03d5514545900373b017b8b0b2963b9c1",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 816
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/pcare/Admin.php",
+      "fingerprint": "d6747462b01ecb1d4e822bfb255f61af674835651d8af078c40f519e47cf1c4a",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1169
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/pcare/Admin.php",
+      "fingerprint": "d706e25c8a4bb0b91fe8707b8ef1f84f02a2643102582d58bcb1f31c1c70dd16",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 894
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/pcare/Admin.php",
+      "fingerprint": "f961fe1e647525bc0540987fbf4c78892b6fa4277efd0545e0a5844908432b24",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 185
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/pcare/Admin.php",
+      "fingerprint": "fa59f0d33d627474b9b73ee02efa8f82adda35db36d4f1f7a5dc67d978df64f6",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1249
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/penjualan/Admin.php",
+      "fingerprint": "0e09f025686d7bb204f6ca4c9601517cbcc7c40ac539f9de76b597a2f837f635",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 443
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/penjualan/Admin.php",
+      "fingerprint": "6ae084ec6bf49d7c015beb344845902352e2a50878f5648260ca6cfffdf1bc51",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 429
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "array.duplicateKey",
+      "path": "plugins/radiologi/Admin.php",
+      "fingerprint": "2297450870f92a68d0cabbffbb2214c4d062666000d1a0a84c13a0de463404d3",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 850
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "array.duplicateKey",
+      "path": "plugins/radiologi/Admin.php",
+      "fingerprint": "ae9b9dbe5b106b7002c6cea39cb8ab8669318de8ee3fe3906b1d6843de65696f",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 948
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/radiologi/Admin.php",
+      "fingerprint": "7f6af7efd20767c1c469d712d37f85742094b3805c2b85b434943e62100f25fd",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1247
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/radiologi/Admin.php",
+      "fingerprint": "7fb1563f39b56f4e8a74290070f453c6f236bd6b74b005f6db45bfb03062e4d8",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1264
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/radiologi/Admin.php",
+      "fingerprint": "9e6b9afcfaa6d5bca2cdf1101ee098fdfb8b6c072c1bf79472ecf14c409b3d36",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1924
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/radiologi/Admin.php",
+      "fingerprint": "e6cf3aacf5117120c95be17e8108588fa559867e71535a7e8ef30b9dcb96f194",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1936
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/rawat_inap/Admin.php",
+      "fingerprint": "ecc55a859d4b29177eb435c54e8776ca3d4db7f9d1adf528342cf9cbca7dcd6a",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1397
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/rawat_jalan/Admin.php",
+      "fingerprint": "23088db1486772d5534dfc11e83d12c53e6c51516f3fc4df5a7854802ec07909",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1711
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/rawat_jalan/Admin.php",
+      "fingerprint": "bbf4293e30002538ab6eb7ec32b8817e8e6058979535bab852494ae2edcb8990",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 2541
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/rawat_jalan/Admin.php",
+      "fingerprint": "f3b1163602fbd610563b4e2514ebea2d0464a434c71abdd90e129127ce4d70ea",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 2535
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/rawat_jalan/Admin.php",
+      "fingerprint": "f56c509935f8f37f019d1a700387e7fbf628f796e5bd1536655a745e25ab82ec",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 2515
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.nameCase",
+      "path": "plugins/satu_sehat/Admin.php",
+      "fingerprint": "4f9d1ff2ae01a964b1e1f2a4e226160de5dc281c4abc556488dcdb68d80cd234",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 5451
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "requireOnce.fileNotFound",
+      "path": "plugins/satu_sehat/Admin.php",
+      "fingerprint": "afe06a0c2dd855bdcdd5a03516b05c3f88f96e09efd5e614e6e77b1384c543e9",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 5443
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/satu_sehat/Kyc.php",
+      "fingerprint": "0c1b5c363619b36eb806602d9da574076f6b6337ccc3ede6369320e962a64aa6",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 190
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/satu_sehat/Kyc.php",
+      "fingerprint": "1146e52e8b61560346d0f38f4a64585ba9ed653b0a48273bb50609d25b93bee1",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 85
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/satu_sehat/Kyc.php",
+      "fingerprint": "379b1651f3e33870c8ca2fcca6eff915b75da92cb52da21f2e23f5506ce4bb4b",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 112
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/satu_sehat/Kyc.php",
+      "fingerprint": "5acec15bff317653acb643db984dd6237b741a30790fde7b0d7d00fc83402cdc",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 34
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/satu_sehat/Kyc.php",
+      "fingerprint": "65894198308d9b2379920259e7bad57b69f22838618226e45a45dc00632b0351",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 129
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/satu_sehat/Kyc.php",
+      "fingerprint": "6edd70cad7ed65e63b268869df78a623cd13017442c547efdeb4979cd74dc627",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 130
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/satu_sehat/Kyc.php",
+      "fingerprint": "7cacda03154ca9ee84aca140ba858fc21be352991ed1f3d1362206310c1cbe71",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 47
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/satu_sehat/Kyc.php",
+      "fingerprint": "89d843e0095d65e9bf9160e81cea42d3858cb93aad5907153ce5842850fe722d",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 191
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/satu_sehat/Kyc.php",
+      "fingerprint": "933b3476a8b47ea5da73e4577a8fa03bd6a9717f5e601f590085e056879e34f4",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 57
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "parameter.requiredAfterOptional",
+      "path": "plugins/satu_sehat/src/DiagnosticReport.php",
+      "fingerprint": "f8e98c5b19de3e22ca5c151728ed85c7b275a4d0232ca6c8b646ecad10bb248b",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 18
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "method.tentativeReturnType",
+      "path": "plugins/settings/inc/RecursiveDotFilterIterator.php",
+      "fingerprint": "3df0b44389a286dd5003090734176ec28d4252aa571c6e45ad7d6e6ed60ce0ef",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 6
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "return.missing",
+      "path": "plugins/users/Admin.php",
+      "fingerprint": "ef093a01fab8a18bfa63708d969b74c34f71a3eac6862d28edf0fbf30b029eb6",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 476
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/utd/Admin.php",
+      "fingerprint": "41671709ee0e28eed309476963e6d8894c95a42b4507bf437c3ca65116fb0ccf",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 165
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/utd/Admin.php",
+      "fingerprint": "451703b48c28aefd44df4d912ff7cc45ef9c6c3a64c43e2d05e3baf8efe92ecc",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 141
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/utd/Admin.php",
+      "fingerprint": "5571e0f40e8afcfc277506385188d910c335cfe35beca0b8af30b36569e59707",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 160
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/utd/Admin.php",
+      "fingerprint": "6d19091afecade9d0a8ca28617b0f9c93bd0f5d1ae6c3bf9c71d694be2aec3d8",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 351
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/vclaim/Admin.php",
+      "fingerprint": "01385874a34f847fc159e76b6037ed70b19a836923b896a5ff49eb54b1b18a77",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 908
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/vclaim/Admin.php",
+      "fingerprint": "0143f2d3075cb8412fa38919351460365dca63bdf87543ed59a3b863b50d8772",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 818
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/vclaim/Admin.php",
+      "fingerprint": "0598c13d5d058213f81cd2709fc1e0e6702e33be8fe01dce50d61d658e858706",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 241
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/vclaim/Admin.php",
+      "fingerprint": "071b4c07463313411984a6d55b8e9937852c61e12d86cfedc61904ba1e65cdc1",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1117
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/vclaim/Admin.php",
+      "fingerprint": "0783ed048ee458ddc6c3dc4d5f9fa6fe69ac51ef3b8b9c3fd0756a6abb30001e",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1826
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/vclaim/Admin.php",
+      "fingerprint": "0ad520676aae916580bc4c91dc5c0a7855dff4e4c1ca39c9b209f45507d73f4d",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1654
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/vclaim/Admin.php",
+      "fingerprint": "0c7dd68b19f0137c66467d7b0061020e399ca7552b02e0b3ee0fe0e0e486d94d",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1941
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/vclaim/Admin.php",
+      "fingerprint": "144be773c79a87d2f2a7b01f55c0caed2ffa4184a9701263e5b6d43e0c06d8cf",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 2435
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/vclaim/Admin.php",
+      "fingerprint": "1814e84a5f102813cb27e94f74f92c63ea7853451b6cdc0611c0e616c12f85dd",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1974
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/vclaim/Admin.php",
+      "fingerprint": "1fbcf71ebf329bddd931da345ac6094e22a1bab562cb70700d1ac258dc0994d7",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 649
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/vclaim/Admin.php",
+      "fingerprint": "22a0fb767a96661ef2f2911bc947e31273c9b3852d19f71bd05c5d2aff85ea03",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 2962
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/vclaim/Admin.php",
+      "fingerprint": "23f35b37d30d41e0481d2c2dbaa3389ae3e2d6f8f9ebddc664818463c73501da",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 2921
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/vclaim/Admin.php",
+      "fingerprint": "247cd2dba7da5bcd6358f8ac123589be7763aa6987ef96c2cb38666f1576a0b9",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1742
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/vclaim/Admin.php",
+      "fingerprint": "26585a0ee812a3e28e5b58ec3def41819c82b7b3b4d058514373560ad62aec56",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 3372
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/vclaim/Admin.php",
+      "fingerprint": "2ca15b958ad89326bf2fae859cba8ea8b5fb68f9e4bfe2ad65e5ea670ab13e1c",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1537
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/vclaim/Admin.php",
+      "fingerprint": "2ddbfce46dd984486ef8fde9af39fc13d92ee0dba9eddc5695a2f7915878af27",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 2370
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/vclaim/Admin.php",
+      "fingerprint": "320018c4f29bfef1bd1b581b5858327bc9f5bf0d22b08ce62c1fc8bf4c025769",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1027
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/vclaim/Admin.php",
+      "fingerprint": "35f4f6c34560ba387a3f3def589c3047edfde791aabd78c517e1b62554498934",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 2994
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/vclaim/Admin.php",
+      "fingerprint": "372db9b3179d678ff4420d6dc19d235fe92c7d38e5b6b9fb6aee3274d2ceda35",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 938
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/vclaim/Admin.php",
+      "fingerprint": "388d4dc4908d51c611ae61611299206efa703561d134c73ecf33ada16f16edf8",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1057
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/vclaim/Admin.php",
+      "fingerprint": "3f18cbbafee08c05143d3d5b587fb62201c03868e177f255865f295680a15fc1",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1318
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/vclaim/Admin.php",
+      "fingerprint": "4700a85f14ef7af2cf73589dd33388ca64930e91d1955b8ccf8cdfe8ca8b54e6",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1583
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/vclaim/Admin.php",
+      "fingerprint": "558f94c7c086588d40dd900772038cecec12a83a05cc13a7be50e395bc4e3c34",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 784
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/vclaim/Admin.php",
+      "fingerprint": "5a1be31d6984585384298af5596ae3150e99901d4b13cbef8fbefe9bc35dde1e",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 3579
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/vclaim/Admin.php",
+      "fingerprint": "5beca4bded006e27b58a36b345fb6d11718f984cf815e4654a5a5b4ec5c0590d",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 601
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/vclaim/Admin.php",
+      "fingerprint": "5d87527e43ab9bebb58c4d627f287457316851886fbce12949fb5510d43f3e28",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1684
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/vclaim/Admin.php",
+      "fingerprint": "5fc6ecf6fdfb9ffdb7d768bdd2da5bd67c3e9d66941650fd08beb26ddfb796fe",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 2819
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/vclaim/Admin.php",
+      "fingerprint": "61c636e7874c47b07a0a585f151ee2df7035efc83fb06af1c7994cd8e8826a5b",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1288
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/vclaim/Admin.php",
+      "fingerprint": "65ab30ea814d76f3c58293edf6dd0d1c81b8307497354d8d0e11fe9dfaea4c57",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1179
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/vclaim/Admin.php",
+      "fingerprint": "66763eb643941fbb9e28c14b99c3c27896dbf7e2ebc0c4b5d25063221aafaba7",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1258
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/vclaim/Admin.php",
+      "fingerprint": "688fb445d8eb5cd282961a0feb9074bf531001049c06453f8de43366e9e3e0fd",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 2405
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/vclaim/Admin.php",
+      "fingerprint": "712bf4bdc1cb95bb84002b02cd5f733d84fc87a54c00cc5fb66d249f51ba9a15",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1087
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/vclaim/Admin.php",
+      "fingerprint": "75cb0194c0fcb24f8a497a986caa7a0f9f9ebb56d4e1968738eaacf5d868fb9e",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 997
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/vclaim/Admin.php",
+      "fingerprint": "7670feadd2293fb9cb689700918042e501afc95543651acf368b9fab0c311382",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1408
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/vclaim/Admin.php",
+      "fingerprint": "7e85463794e6b567a381287d094926f630bbc4f4dbf350bdc4fb198b6f89b6ba",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 2036
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/vclaim/Admin.php",
+      "fingerprint": "89bb332f70f2e534a02726084a4cad1efe5c26ea22dfb24b742bfb864dfe5294",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 2871
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/vclaim/Admin.php",
+      "fingerprint": "8fea2350c99377131503a4c968bf3312652eaa7e0c0b8492484e9e2d66c74131",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 2465
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/vclaim/Admin.php",
+      "fingerprint": "922b2ce774640fedaf36328e6ebc6d1b00afe5082c836cb7340a8a2d2e45d4f2",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 3524
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/vclaim/Admin.php",
+      "fingerprint": "93334311c12f75bfdf448951ef4f04be90424a3b91d44d483d121901aac276ca",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 2149
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/vclaim/Admin.php",
+      "fingerprint": "9cddef3e2550928ed333875ff9a9a0802ef0a78b4b99fb8bac4f89f8f5076594",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1910
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/vclaim/Admin.php",
+      "fingerprint": "a213eeb5a7ebafa356e0be81fa5bc42673b059a6cc2284d86b16f88c5b0e0269",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1348
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/vclaim/Admin.php",
+      "fingerprint": "a831a4ecb0a2849c8565f1993934c7094ac584c9334742307a2abae90f9122bc",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1713
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/vclaim/Admin.php",
+      "fingerprint": "a9704b6b886776db7216a16eebd1eb2dc7a80a516207dc560d0ff92f18afb6be",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1438
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/vclaim/Admin.php",
+      "fingerprint": "ab8de32c37b124498193d38e9278ddfa9edda664e6381cad56f2e885baa8846f",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 967
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/vclaim/Admin.php",
+      "fingerprint": "ad609c9e78582a8ad16b5dc2a2af05311ac2b10f7c2a74d995c26215931923fb",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1777
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/vclaim/Admin.php",
+      "fingerprint": "b0f1a8b163db28e35f4c470576a17560a7f3aeff147ba08532c9dbe73a4fdfb3",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 2245
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/vclaim/Admin.php",
+      "fingerprint": "b78abfd605ee630e4ad69e1027df642e4283914138682393c2379db4c547c93e",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 2305
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/vclaim/Admin.php",
+      "fingerprint": "bbf847dc86d6e7d1afbedcfeeef3afa8def7accd1b9bbd550c927d83d40f7313",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 847
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/vclaim/Admin.php",
+      "fingerprint": "c694043f07f028d9fbb6fb954b1b94d82eb8da278549e8be7ecb7b59cc31fd98",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 2590
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/vclaim/Admin.php",
+      "fingerprint": "c74366c58e6ea8dfccd5a75a97efe561206d5e7d2fdb820f45aea75c8131ccd5",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 2108
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/vclaim/Admin.php",
+      "fingerprint": "d3fe70ca8d5a2b2315291c5dba1c4593e575a1a17ef7e9568ac16ed0f63d5f21",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 877
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/vclaim/Admin.php",
+      "fingerprint": "d4a69371eefaf6c3214a967426fa450a91c47cff89b168b76f53c42cc74527dc",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1624
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/vclaim/Admin.php",
+      "fingerprint": "d85c252506ad1b376cfaf6b439e90723e2ce3812d43e8a70a8426350cdbbfb25",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 2004
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/vclaim/Admin.php",
+      "fingerprint": "d9519d11b8cdcc38dedd455c5641ccac8df75067ada2a29663939e80d9c74edd",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 3474
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/vclaim/Admin.php",
+      "fingerprint": "dc3f38da05f6ae6465f59f09945c768a04f9b60dcc3a2970809f6d328a0c1557",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1378
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/vclaim/Admin.php",
+      "fingerprint": "dd6188242b50e2ecb726937c99024f90bd6f210753663462b6e07a1c836e21d0",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1147
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/vclaim/Admin.php",
+      "fingerprint": "de3649ea2b768650808da933e79ada8ff726480f5ee7913f8c36b91025f0a12d",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 2537
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/vclaim/Admin.php",
+      "fingerprint": "e082930188fe2951b6aa7a5ef97bd65c8c7154e387e5474f971777036b04c759",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 2335
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/vclaim/Admin.php",
+      "fingerprint": "e3a6f92e7700b50460bf2ab8748d85ce5ade3fb940e70ab73bf1d1b8c3ea522f",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 3185
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/vclaim/Admin.php",
+      "fingerprint": "e5a5c22be1d36f38b5ab746e488d3da67ff1dafbd9d60a279b29a89278eb09c0",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 2275
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/vclaim/Admin.php",
+      "fingerprint": "ed9fd8de95ed42403d12d70bec8498b05a93c662c6b9d863c1adbb1126194a40",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1211
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/vclaim/Admin.php",
+      "fingerprint": "ef5c48ed59854abb43325a5555d3db9878f210fc0c26d7e0129883e5557183b2",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 2215
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/vclaim/Admin.php",
+      "fingerprint": "f1f7b18962b9708997b913a0285cf32b31cd51fb690e9a92c84240bebc854183",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1880
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/vclaim/Admin.php",
+      "fingerprint": "f42d097c0b402b70d266fee55b1f225a4162ff7487673a738e512687e80b10f9",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 2072
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/vedika/Admin.php",
+      "fingerprint": "2bf3aaccecff1200616dab239abce5bb75a7a04d25a64020e919a62ee709cf53",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 2210
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/vedika/Admin.php",
+      "fingerprint": "d92d484ffff0d37a69a478f03db325a5d2025c5b987a4f739e8101d721e27335",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 2162
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "variable.undefined",
+      "path": "plugins/vedika/Admin.php",
+      "fingerprint": "0aa27e9c8d075abe9db396d9c858bb2c6d1289a5e2ef3630869dbe0f2eeea757",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1318
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "variable.undefined",
+      "path": "plugins/vedika/Admin.php",
+      "fingerprint": "0ac7c2f2e81dcd57e0db9a1e5569c199824915e3f3fad2c2aad25519315b10b4",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1914
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "variable.undefined",
+      "path": "plugins/vedika/Admin.php",
+      "fingerprint": "116b6cb21c4ca12186fb62e5d7d67aed807ddb07a023c082e28b7bf8fbeaeb8e",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1317
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "variable.undefined",
+      "path": "plugins/vedika/Admin.php",
+      "fingerprint": "21a2f13318adb479f0a6e0e9f7b8d7e7ccb577addf8ae03a4c03a22ad9da5259",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1316
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "variable.undefined",
+      "path": "plugins/vedika/Admin.php",
+      "fingerprint": "2fcadadcb00c78839f5ab56d16db5881fc96a281b5654e7b56e835d78e4e3f81",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 4490
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "variable.undefined",
+      "path": "plugins/vedika/Admin.php",
+      "fingerprint": "307094e969ba7dde43e7151a083e8d8c9e59ce9718b2aa598c62cfaabc553f43",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1075
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "variable.undefined",
+      "path": "plugins/vedika/Admin.php",
+      "fingerprint": "47287d38aada7c5a4c4ddb3cd427083957f90bb8837b406658f4545fb917949f",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1913
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "variable.undefined",
+      "path": "plugins/vedika/Admin.php",
+      "fingerprint": "64e45196446b1e5d4f4721d6ee7a18646d3ebc9c665bca4e0427463d08517a84",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1076
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "variable.undefined",
+      "path": "plugins/vedika/Admin.php",
+      "fingerprint": "65ba1fac2a8f477f73262f46436488b94a937e555c5540060c05301c63486a75",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 4489
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "variable.undefined",
+      "path": "plugins/vedika/Admin.php",
+      "fingerprint": "73082ead625a089fbadb1ae572ec6dac9b7cca72d918397049862e107d97e976",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1556
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "variable.undefined",
+      "path": "plugins/vedika/Admin.php",
+      "fingerprint": "aae2893c41d7eb38edb36146904787393d9bb7dbaa73dc330f5b6d65afa4964d",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 4488
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "variable.undefined",
+      "path": "plugins/vedika/Admin.php",
+      "fingerprint": "ab751e9a31669c27b3b8ef562d7adff873a433d34977c68a1e1b80532942fc2c",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1915
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "variable.undefined",
+      "path": "plugins/vedika/Admin.php",
+      "fingerprint": "c219b676c080b00e8318fa602ee43ae53b0b8d75ad8130d13a6468a2d5a5c03c",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1555
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "variable.undefined",
+      "path": "plugins/vedika/Admin.php",
+      "fingerprint": "e83210a8a4dbf0927fa09913766b27920d41016379e1830803861b0f3609c1b4",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1077
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "variable.undefined",
+      "path": "plugins/vedika/Admin.php",
+      "fingerprint": "f97862e891c1651bfe799b36bf77e7e58978dd809ae2bf5227746679bb75b79f",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1554
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "variable.undefined",
+      "path": "plugins/vedika/Site.php",
+      "fingerprint": "2b9e0260b18225792ff4c3ca59a0dc65028ce1b148d7be4fffcdedabcaafeeea",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 882
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "variable.undefined",
+      "path": "plugins/vedika/Site.php",
+      "fingerprint": "2ced9c58dea4795a6420c7ba0e279e34e59d113f2529c2562d7c4e0fdfe01de9",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 674
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "variable.undefined",
+      "path": "plugins/vedika/Site.php",
+      "fingerprint": "65251c814364613ec8c57887bf0fa8cc477e4931499576ac6943907b3387d8e2",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 635
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "variable.undefined",
+      "path": "plugins/vedika/Site.php",
+      "fingerprint": "90bf86eb5d24104a5724b30ac809ebe7fc86d6f4cedb61b5b423b16a0c1f4929",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 883
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "variable.undefined",
+      "path": "plugins/vedika/Site.php",
+      "fingerprint": "af1e79d275d86f27af474e4cc88c52e8e9986ec2b0d044f5ed964bee435fc5e5",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 674
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "variable.undefined",
+      "path": "plugins/vedika/Site.php",
+      "fingerprint": "c2daa373cc56ed3990c6f95c0a9b9b354564ead5f3d5aae9996cca9a98a2c6e7",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 917
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "variable.undefined",
+      "path": "plugins/vedika/Site.php",
+      "fingerprint": "d68c5709ab0dfa649ea5bcaa1e02bdc689d48b1dd4be54669e2fd785f9829806",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 635
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/veronisa/Admin.php",
+      "fingerprint": "15d43a46868a2d3fcbb32daace7d6c76e2b350c0110fafd907cc99fac34cd881",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1364
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/veronisa/Admin.php",
+      "fingerprint": "2bd1b70bd739b4611e11170592a1d61981c30c380af1ae97d7049d46923594ae",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1316
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/veronisa/Admin.php",
+      "fingerprint": "394f4dcfdd7955eab9104034b4dcc82dec6eedfdde8c6cef11aa05d4053ba530",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1136
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/veronisa/Admin.php",
+      "fingerprint": "5a403b8db724dedffd4d8014bd0c60ac69ca39ea84fb1a51bbd5ab6454bbfe7a",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1244
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/veronisa/Admin.php",
+      "fingerprint": "96bfe53e3f1b5d7b84fb7ae96a11164407589d65cc4c6ab20c5666fe5d6f1ebe",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 708
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "plugins/veronisa/Admin.php",
+      "fingerprint": "983dc65f0ee8e6564f922d1822b6ec8a50cc22f834bc2e7d7a278cd4b08313e5",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1047
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "regexp.pattern",
+      "path": "plugins/website/Admin.php",
+      "fingerprint": "68bc921e3b9e7adcdbd2afa5a430f75aff5cf195241159cd5492f83d8a2eaf60",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 575
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "variable.undefined",
+      "path": "plugins/website/Admin.php",
+      "fingerprint": "61b202b72304a3a8eb9f1f719e1e46e0c6cdaed0dd265679e4715df034c11bc3",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 708
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "systems/functions.php",
+      "fingerprint": "7205ec67295c4b70269cf585d82e2278411f98df61b620edb6dd3c33221290a7",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 562
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "new.static",
+      "path": "systems/lib/Parsedown.php",
+      "fingerprint": "5299ed9ddc720de6a022dc1b7c4f32450526cfb58df5bdf1ca8d21dc0cea25b7",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 1295
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "parameter.requiredAfterOptional",
+      "path": "systems/lib/PcareService.php",
+      "fingerprint": "172dc3107abe8ffaa9e272d99394a271f42c50e2dbd55122d4d7ef871f4028a5",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 28
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "parameter.requiredAfterOptional",
+      "path": "systems/lib/PcareService.php",
+      "fingerprint": "1c56dc06e947819cd1a5c6d785740fb162b6af41f59673e8b5039b369c64b3ec",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 28
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "parameter.requiredAfterOptional",
+      "path": "systems/lib/PcareService.php",
+      "fingerprint": "2aa80d6b643ba3e100313cf24e5bf4188a62c580adeddf52e7aa3d327e41dcc2",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 28
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "parameter.requiredAfterOptional",
+      "path": "systems/lib/PcareService.php",
+      "fingerprint": "e4ccf5f563982c8c7535fe0044f5f7ce7387e02d4f21217680f8dd22be5f79c4",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 28
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "parameter.requiredAfterOptional",
+      "path": "systems/lib/PcareService.php",
+      "fingerprint": "e65aa31f3796cd308021616145697b297e42c55e6e1d80ebc5bccd5dcc178c22",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 28
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "parameter.requiredAfterOptional",
+      "path": "systems/lib/PcareService.php",
+      "fingerprint": "e91b8d5174013b90c8f8229a892e7e0f79affca81e5821d75d52f73d41b572f2",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 28
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "workerman.php",
+      "fingerprint": "32737ec4d5afe900b91378f46fd0b274d94e39dd05cafb0cc5078bd9eaa4a210",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 36
+    },
+    {
+      "alat": "phpstan",
+      "aturan": "class.notFound",
+      "path": "workerman.php",
+      "fingerprint": "52c6c75b166eadfe32bf1e9119541cbb57d88c84df4e1d26f479f569fb4aa6b6",
+      "alasan": "temuan lama saat adopsi 2026-12-06",
+      "baris": 6
+    }
+  ]
+}
